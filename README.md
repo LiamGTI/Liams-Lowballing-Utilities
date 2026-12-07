@@ -9,7 +9,7 @@
 
 Get notified when buyers visit, compare items against auctions, and spot changed items in repeat trades.
 
-[Download / Releases](https://github.com/LiamGTI/Liams-Lowballing-Utilities/releases) · [Full guide](docs/GUIDE.md)
+[Download / Releases](https://github.com/LiamGTI/Liams-Lowballing-Utilities/releases) · [Full guide](docs/GUIDE.md) · [Discord](https://discord.gg/feuufAsztR)
 
 **Public alpha.** Bugs are possible. Trade checks cover selected items and cannot guarantee a scam-free trade. Always inspect the final offer before accepting.
 
