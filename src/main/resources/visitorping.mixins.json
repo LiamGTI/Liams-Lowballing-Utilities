@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "dev.visitorping.mixin",
+  "client": ["ChatTooltipCaptureMixin", "ChatPinControlsMixin", "AuctionPinMixin", "TradeComparisonMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

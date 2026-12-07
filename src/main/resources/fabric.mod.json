@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "visitorping",
+  "version": "${version}",
+  "name": "Liam's Lowballing Utilities",
+  "description": "Client-side visitor alerts, pinned item tooltips, and trade comparison for Hypixel SkyBlock.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.visitorping.VisitorPing"]
+  },
+  "mixins": ["visitorping.mixins.json"],
+  "depends": {
+    "minecraft": "26.2",
+    "java": ">=25",
+    "fabricloader": ">=0.20.1",
+    "fabric-api": ">=0.161.0"
+  }
+}
